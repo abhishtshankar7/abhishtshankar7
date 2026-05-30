@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Abhisht Shankar 
 
-<!--
-**abhishtshankar7/abhishtshankar7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Software Engineering student at BITS-RMIT University  
+ Currently learning: Java, Data Structures & Algorithms  
+ Goal: Software Engineer at a top tech company by 2027  
+ Originally from India, based in Melbourne
 
-Here are some ideas to get you started:
+##  Tech Stack
+- **Languages:** Java, Python, JavaScript
+- **Currently exploring:** Spring Boot, SQL, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Projects
+(I'll add these as I build them)
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/abhisht-shankar-605b91329?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+- Email: abhishtshankar07@gmail.com
